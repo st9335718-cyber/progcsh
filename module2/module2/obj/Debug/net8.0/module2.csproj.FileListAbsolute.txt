@@ -1,0 +1,14 @@
+C:\sharp\module2\module2\bin\Debug\net8.0\module2.exe
+C:\sharp\module2\module2\bin\Debug\net8.0\module2.deps.json
+C:\sharp\module2\module2\bin\Debug\net8.0\module2.runtimeconfig.json
+C:\sharp\module2\module2\bin\Debug\net8.0\module2.dll
+C:\sharp\module2\module2\bin\Debug\net8.0\module2.pdb
+C:\sharp\module2\module2\obj\Debug\net8.0\module2.GeneratedMSBuildEditorConfig.editorconfig
+C:\sharp\module2\module2\obj\Debug\net8.0\module2.AssemblyInfoInputs.cache
+C:\sharp\module2\module2\obj\Debug\net8.0\module2.AssemblyInfo.cs
+C:\sharp\module2\module2\obj\Debug\net8.0\module2.csproj.CoreCompileInputs.cache
+C:\sharp\module2\module2\obj\Debug\net8.0\module2.dll
+C:\sharp\module2\module2\obj\Debug\net8.0\refint\module2.dll
+C:\sharp\module2\module2\obj\Debug\net8.0\module2.pdb
+C:\sharp\module2\module2\obj\Debug\net8.0\module2.genruntimeconfig.cache
+C:\sharp\module2\module2\obj\Debug\net8.0\ref\module2.dll
