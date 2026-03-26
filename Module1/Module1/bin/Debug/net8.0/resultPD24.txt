@@ -1,0 +1,11 @@
+--- Результати виконання операцій ---
+
+IF YOU CAN DREAM A WORLD, C# CAN BUILD IT.
+AS THE PRIMARY LANGUAGE FOR UNITY, IT EMPOWERS CREATORS TO BRING 3D UNIVERSES TO LIFE.
+CODING IN C# ISN'T JUST WORK; IT’S PURE DIGITAL CRAFTSMANSHIP.
+PD24
+------------------------
+Кількість символів у тексті: 200
+------------------------
+Кількість слів у тексті: 36
+------------------------
